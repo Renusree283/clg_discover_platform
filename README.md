@@ -1,0 +1,2 @@
+A modern frontend-based web application that helps students explore and compare colleges through an intuitive and responsive user interface. The platform provides searchable college listings, detailed college information, filtering options, and a smooth browsing experience.
+Built using modern frontend technologies with a focus on reusable components, scalable UI architecture, and clean user experience.
